@@ -1,0 +1,92 @@
+{
+  "jobs": [
+    {
+      "id": "job_office",
+      "title": "Office Employee",
+      "district": "Downtown",
+      "position": [44.0, 0.0, -8.0],
+      "base_salary": 280,
+      "energy_cost": 25,
+      "task_type": "office_sprint",
+      "task_prompt": "Complete quarterly reports at Soul Tower Plaza.",
+      "description": "Analyze data and coordinate business operations in Downtown."
+    },
+    {
+      "id": "job_delivery",
+      "title": "Delivery Driver",
+      "district": "Shopping",
+      "position": [6.0, 0.0, -24.0],
+      "base_salary": 240,
+      "energy_cost": 22,
+      "task_type": "waypoint_delivery",
+      "task_prompt": "Pick up parcel at Shopping Hub and deliver to the marked drop point.",
+      "description": "Fast parcel courier connecting Shopping and Residential districts."
+    },
+    {
+      "id": "job_taxi",
+      "title": "Taxi Driver",
+      "district": "Downtown",
+      "position": [36.0, 0.0, 14.0],
+      "base_salary": 300,
+      "energy_cost": 24,
+      "task_type": "waypoint_taxi",
+      "task_prompt": "Transport passenger from Downtown Hub to destination marker.",
+      "description": "Drive citizens safely across Soul City districts."
+    },
+    {
+      "id": "job_restaurant",
+      "title": "Restaurant Worker",
+      "district": "Shopping",
+      "position": [-6.0, 0.0, 20.0],
+      "base_salary": 190,
+      "energy_cost": 18,
+      "task_type": "counter_service",
+      "task_prompt": "Prepare and serve orders at Soul Bistro.",
+      "description": "Cook, plate, and serve bustling lunch crowds."
+    },
+    {
+      "id": "job_shop_manager",
+      "title": "Shop Manager",
+      "district": "Shopping",
+      "position": [4.0, 0.0, 6.0],
+      "base_salary": 320,
+      "energy_cost": 25,
+      "task_type": "inventory_audit",
+      "task_prompt": "Restock shelves and balance daily sales at Soul Mall.",
+      "description": "Lead retail operations inside the Shopping District."
+    },
+    {
+      "id": "job_mechanic",
+      "title": "Mechanic",
+      "district": "Residential",
+      "position": [-30.0, 0.0, 22.0],
+      "base_salary": 270,
+      "energy_cost": 24,
+      "task_type": "vehicle_tune",
+      "task_prompt": "Inspect engines and repair vehicles at Maple Garage.",
+      "description": "Diagnose and tune city cars and motorcycles."
+    },
+    {
+      "id": "job_business_owner",
+      "title": "Business Owner",
+      "district": "Downtown",
+      "position": [56.0, 0.0, 6.0],
+      "base_salary": 550,
+      "energy_cost": 30,
+      "task_type": "executive_cycle",
+      "task_prompt": "Oversee your Soul Ventures franchise and collect daily profits.",
+      "description": "Manage investments and scale your local enterprise."
+    },
+    {
+      "id": "job_real_estate",
+      "title": "Real Estate Agent",
+      "district": "Residential",
+      "position": [-48.0, 0.0, -8.0],
+      "base_salary": 380,
+      "energy_cost": 22,
+      "task_type": "property_tour",
+      "task_prompt": "Host property viewings across Residential & Downtown blocks.",
+      "description": "Help Soul City newcomers find apartments and villas."
+    }
+  ]
+}

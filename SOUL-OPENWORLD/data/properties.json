@@ -1,0 +1,56 @@
+{
+  "properties": [
+    {
+      "id": "apt_maple_studio",
+      "name": "Maple Street Studio (Rent)",
+      "category": "Apartment",
+      "district": "Residential",
+      "purchase_price": 0,
+      "rent_per_day": 150,
+      "is_rental": true,
+      "door_position": [-42.0, 0.0, -34.0],
+      "interior_style": "studio",
+      "max_furniture": 8,
+      "description": "Affordable starter studio apartment in Maple Residential block."
+    },
+    {
+      "id": "house_oak_cottage",
+      "name": "Oakview Starter House",
+      "category": "House",
+      "district": "Residential",
+      "purchase_price": 8500,
+      "rent_per_day": 0,
+      "is_rental": false,
+      "door_position": [-62.0, 0.0, -18.0],
+      "interior_style": "house",
+      "max_furniture": 14,
+      "description": "Cozy two-room house with front lawn and private parking bay."
+    },
+    {
+      "id": "apt_skyline_loft",
+      "name": "Skyline Downtown Loft",
+      "category": "Apartment",
+      "district": "Downtown",
+      "purchase_price": 14000,
+      "rent_per_day": 0,
+      "is_rental": false,
+      "door_position": [52.0, 0.0, -24.0],
+      "interior_style": "loft",
+      "max_furniture": 16,
+      "description": "Modern high-rise loft steps away from Downtown headquarters."
+    },
+    {
+      "id": "villa_azure_crest",
+      "name": "Azure Crest Villa",
+      "category": "Luxury Villa",
+      "district": "Residential",
+      "purchase_price": 32000,
+      "rent_per_day": 0,
+      "is_rental": false,
+      "door_position": [-64.0, 0.0, 26.0],
+      "interior_style": "villa",
+      "max_furniture": 24,
+      "description": "Prestigious multi-room villa overlooking Soul City."
+    }
+  ]
+}

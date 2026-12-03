@@ -1,0 +1,88 @@
+{
+  "vehicles": [
+    {
+      "id": "scooter_zip",
+      "name": "Zippy Metro Scooter",
+      "type": "Scooter",
+      "price": 900,
+      "top_speed": 18.0,
+      "acceleration": 14.0,
+      "turn_speed": 2.8,
+      "length": 1.8,
+      "width": 0.75,
+      "height": 1.05,
+      "default_color": "#38bdf8",
+      "description": "Nimble electric city scooter. Easy to park anywhere."
+    },
+    {
+      "id": "moto_pulse",
+      "name": "Pulse 400R Motorcycle",
+      "type": "Motorcycle",
+      "price": 2200,
+      "top_speed": 28.0,
+      "acceleration": 18.0,
+      "turn_speed": 2.6,
+      "length": 2.1,
+      "width": 0.85,
+      "height": 1.15,
+      "default_color": "#ef4444",
+      "description": "Agile street motorcycle built for fast downtown commutes."
+    },
+    {
+      "id": "hatch_civic",
+      "name": "Soul Compact Hatch",
+      "type": "Hatchback",
+      "price": 3500,
+      "top_speed": 22.0,
+      "acceleration": 12.0,
+      "turn_speed": 2.2,
+      "length": 3.8,
+      "width": 1.8,
+      "height": 1.45,
+      "default_color": "#60a5fa",
+      "description": "Reliable everyday hatchback for city errands and deliveries."
+    },
+    {
+      "id": "sedan_aura",
+      "name": "Aura Executive Sedan",
+      "type": "Sedan",
+      "price": 6500,
+      "top_speed": 25.0,
+      "acceleration": 13.5,
+      "turn_speed": 2.1,
+      "length": 4.4,
+      "width": 1.9,
+      "height": 1.45,
+      "default_color": "#94a3b8",
+      "description": "Comfortable four-door sedan ideal for taxi routes and business."
+    },
+    {
+      "id": "suv_atlas",
+      "name": "Atlas Urban SUV",
+      "type": "SUV",
+      "price": 9800,
+      "top_speed": 24.0,
+      "acceleration": 11.5,
+      "turn_speed": 1.85,
+      "length": 4.7,
+      "width": 2.1,
+      "height": 1.75,
+      "default_color": "#1e293b",
+      "description": "Spacious city SUV with commanding road presence."
+    },
+    {
+      "id": "sport_apex",
+      "name": "Apex GT Sports",
+      "type": "Sports Car",
+      "price": 18500,
+      "top_speed": 34.0,
+      "acceleration": 20.0,
+      "turn_speed": 2.4,
+      "length": 4.3,
+      "width": 1.95,
+      "height": 1.25,
+      "default_color": "#0ea5e9",
+      "description": "High-performance coupe for Soul City's finest avenues."
+    }
+  ]
+}

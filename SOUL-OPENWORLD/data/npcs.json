@@ -1,0 +1,90 @@
+{
+  "npcs": [
+    {
+      "id": "npc_maya",
+      "name": "Maya Lin",
+      "role": "Real Estate Advisor",
+      "category": "office_worker",
+      "district": "Residential",
+      "home_pos": [-40.0, 0.0, -28.0],
+      "shirt_color": "#38bdf8",
+      "dialogues": [
+        "Welcome to Soul City! Maple Street Studio is available for rent right behind me.",
+        "Once you save up Soul Coins, check out Oakview House or Skyline Loft.",
+        "You can manage all properties anytime from your in-game smartphone."
+      ]
+    },
+    {
+      "id": "npc_marcus",
+      "name": "Marcus Vance",
+      "role": "Mall Shopkeeper",
+      "category": "shopkeeper",
+      "district": "Shopping",
+      "home_pos": [2.0, 0.0, -4.0],
+      "shirt_color": "#f59e0b",
+      "dialogues": [
+        "Looking for new clothes, snacks, or electronics? Everything in Soul Mall is locally stocked!",
+        "Tip: Grab food whenever your Energy drops below 30% so you can keep working.",
+        "We also deliver furniture straight to your apartment."
+      ]
+    },
+    {
+      "id": "npc_elena",
+      "name": "Elena Torres",
+      "role": "Auto Showroom Lead",
+      "category": "mechanic",
+      "district": "Shopping",
+      "home_pos": [16.0, 0.0, 22.0],
+      "shirt_color": "#ef4444",
+      "dialogues": [
+        "Need wheels? The Zippy Metro Scooter is super affordable and quick through traffic.",
+        "Purchased vehicles are stored in your Garage app so you can summon them nearby.",
+        "Come by Maple Garage if you want to work as a mechanic!"
+      ]
+    },
+    {
+      "id": "npc_david",
+      "name": "David Park",
+      "role": "Downtown Director",
+      "category": "office_worker",
+      "district": "Downtown",
+      "home_pos": [44.0, 0.0, -4.0],
+      "shirt_color": "#1e293b",
+      "dialogues": [
+        "Downtown is the financial core of Soul City. Offices pay well as you level up.",
+        "Streetlights turn on automatically at dusk—night driving looks great down the avenue.",
+        "Keep completing missions to unlock your Business Owner legacy."
+      ]
+    },
+    {
+      "id": "npc_sara",
+      "name": "Chef Sara",
+      "role": "Bistro Chef",
+      "category": "restaurant_employee",
+      "district": "Shopping",
+      "home_pos": [-6.0, 0.0, 18.0],
+      "shirt_color": "#10b981",
+      "dialogues": [
+        "Fresh espresso and Bento boxes ready! Eating restores both Health and Energy.",
+        "We're always hiring extra hands for lunch shifts."
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "sender": "Maya Lin",
+      "subject": "Welcome to Soul City!",
+      "body": "Hey! Glad you arrived safely. Use the Properties app or visit Maple Street Studio to rent your first place."
+    },
+    {
+      "sender": "Soul City Bank",
+      "subject": "Account Activated (Offline)",
+      "body": "Your local Soul Coins wallet is active with 500 SC starter funds. Check Banking for full transaction logs."
+    },
+    {
+      "sender": "City Transit",
+      "subject": "3 Districts Open",
+      "body": "Residential, Shopping, and Downtown districts are connected via Central Avenue. Drive safely!"
+    }
+  ]
+}

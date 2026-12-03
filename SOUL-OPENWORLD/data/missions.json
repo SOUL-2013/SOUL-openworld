@@ -1,0 +1,160 @@
+{
+  "missions": [
+    {
+      "id": "story_01_explore",
+      "title": "Welcome to Soul City",
+      "category": "Main",
+      "description": "Walk down the Residential Boulevard and reach the Shopping District plaza.",
+      "objective_type": "visit_district",
+      "target": "Shopping",
+      "required_count": 1,
+      "reward_coins": 250,
+      "unlocks": "story_02_rent",
+      "is_daily": false
+    },
+    {
+      "id": "story_02_rent",
+      "title": "A Place to Stay",
+      "category": "Main",
+      "description": "Rent your first Studio Apartment in the Residential District using the Properties app or visiting the apartment door.",
+      "objective_type": "own_property",
+      "target": "apt_maple_studio",
+      "required_count": 1,
+      "reward_coins": 400,
+      "unlocks": "story_03_job",
+      "is_daily": false
+    },
+    {
+      "id": "story_03_job",
+      "title": "First Paycheck",
+      "category": "Main",
+      "description": "Apply for any job and complete 1 work shift to earn your first salary.",
+      "objective_type": "complete_shift",
+      "target": "any",
+      "required_count": 1,
+      "reward_coins": 550,
+      "unlocks": "story_04_vehicle",
+      "is_daily": false
+    },
+    {
+      "id": "story_04_vehicle",
+      "title": "Wheels of Freedom",
+      "category": "Main",
+      "description": "Visit the Vehicle Showroom or Garage app and purchase your first scooter or car.",
+      "objective_type": "own_vehicle",
+      "target": "any",
+      "required_count": 1,
+      "reward_coins": 800,
+      "unlocks": "story_05_downtown",
+      "is_daily": false
+    },
+    {
+      "id": "story_05_downtown",
+      "title": "Heart of Commerce",
+      "category": "Main",
+      "description": "Drive or walk into Downtown District and talk to an Office Worker near Soul Tower.",
+      "objective_type": "visit_district",
+      "target": "Downtown",
+      "required_count": 1,
+      "reward_coins": 1000,
+      "unlocks": "story_06_business",
+      "is_daily": false
+    },
+    {
+      "id": "story_06_business",
+      "title": "Start Your Legacy",
+      "category": "Main",
+      "description": "Reach Level 2 in any job or purchase a Cozy Townhouse to establish your Soul City legacy.",
+      "objective_type": "earn_total",
+      "target": "5000",
+      "required_count": 5000,
+      "reward_coins": 2500,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "side_coffee_break",
+      "title": "Morning Fuel",
+      "category": "Side",
+      "description": "Buy a snack or coffee from a Restaurant or Supermarket to restore energy.",
+      "objective_type": "buy_category",
+      "target": "food",
+      "required_count": 1,
+      "reward_coins": 180,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "side_fresh_fit",
+      "title": "City Style",
+      "category": "Side",
+      "description": "Purchase an outfit from the Clothing Store in the Shopping District.",
+      "objective_type": "buy_category",
+      "target": "clothing",
+      "required_count": 1,
+      "reward_coins": 300,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "career_delivery_run",
+      "title": "Express Courier",
+      "category": "Career",
+      "description": "Complete 2 shifts as a Delivery Driver or Taxi Driver.",
+      "objective_type": "complete_shift",
+      "target": "driving_job",
+      "required_count": 2,
+      "reward_coins": 700,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "driving_cruiser",
+      "title": "Street Cruiser",
+      "category": "Driving",
+      "description": "Drive at least 600 meters through Soul City streets.",
+      "objective_type": "drive_distance",
+      "target": "600",
+      "required_count": 600,
+      "reward_coins": 450,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "explore_social",
+      "title": "Friendly Neighbor",
+      "category": "Exploration",
+      "description": "Talk to 3 citizens across Soul City.",
+      "objective_type": "talk_npc",
+      "target": "any",
+      "required_count": 3,
+      "reward_coins": 220,
+      "unlocks": "",
+      "is_daily": false
+    },
+    {
+      "id": "daily_commute",
+      "title": "Daily Hustle",
+      "category": "Daily",
+      "description": "Complete 1 work shift today (resets on new in-game day).",
+      "objective_type": "complete_shift",
+      "target": "any",
+      "required_count": 1,
+      "reward_coins": 350,
+      "unlocks": "",
+      "is_daily": true
+    },
+    {
+      "id": "daily_stroll",
+      "title": "Daily City Walk",
+      "category": "Daily",
+      "description": "Walk or run 250 meters around Soul City today.",
+      "objective_type": "walk_distance",
+      "target": "250",
+      "required_count": 250,
+      "reward_coins": 200,
+      "unlocks": "",
+      "is_daily": true
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "items": [
+    {
+      "id": "cloth_street_hoodie",
+      "name": "Azure Street Hoodie",
+      "category": "clothing",
+      "shop": "Clothing Store",
+      "price": 180,
+      "color": "#2563eb",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Casual blue urban hoodie."
+    },
+    {
+      "id": "cloth_exec_suit",
+      "name": "Downtown Executive Suit",
+      "category": "clothing",
+      "shop": "Clothing Store",
+      "price": 520,
+      "color": "#1e293b",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Sharp tailored suit for office and business meetings."
+    },
+    {
+      "id": "cloth_crimson_jacket",
+      "name": "Crimson Racer Jacket",
+      "category": "clothing",
+      "shop": "Clothing Store",
+      "price": 380,
+      "color": "#dc2626",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Sporty leather jacket for riders."
+    },
+    {
+      "id": "food_espresso",
+      "name": "Soul Roast Espresso",
+      "category": "food",
+      "shop": "Cafe & Restaurant",
+      "price": 25,
+      "color": "#78350f",
+      "energy_restore": 25,
+      "health_restore": 5,
+      "description": "Quick caffeine boost (+25 Energy)."
+    },
+    {
+      "id": "food_bento",
+      "name": "City Chef Meal Box",
+      "category": "food",
+      "shop": "Cafe & Restaurant",
+      "price": 65,
+      "color": "#f59e0b",
+      "energy_restore": 55,
+      "health_restore": 25,
+      "description": "Hearty warm meal (+55 Energy, +25 Health)."
+    },
+    {
+      "id": "food_groceries",
+      "name": "Supermarket Fresh Pack",
+      "category": "food",
+      "shop": "Supermarket",
+      "price": 90,
+      "color": "#10b981",
+      "energy_restore": 75,
+      "health_restore": 35,
+      "description": "Nutritious groceries (+75 Energy, +35 Health)."
+    },
+    {
+      "id": "elec_headphones",
+      "name": "Pulse Wireless Headphones",
+      "category": "electronics",
+      "shop": "Electronics Shop",
+      "price": 240,
+      "color": "#38bdf8",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Sleek noise-canceling headphones accessory."
+    },
+    {
+      "id": "elec_laptop",
+      "name": "SoulBook Pro Laptop",
+      "category": "electronics",
+      "shop": "Electronics Shop",
+      "price": 1100,
+      "color": "#94a3b8",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Boosts remote work productivity (+15% Office pay)."
+    },
+    {
+      "id": "furn_sofa",
+      "name": "Modern Lounge Sofa",
+      "category": "furniture",
+      "shop": "Furniture Store",
+      "price": 450,
+      "color": "#334155",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Plush sofa for your owned apartment or house."
+    },
+    {
+      "id": "furn_desk",
+      "name": "Minimalist Work Desk",
+      "category": "furniture",
+      "shop": "Furniture Store",
+      "price": 320,
+      "color": "#b45309",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Solid oak desk for home offices."
+    },
+    {
+      "id": "furn_tv",
+      "name": "65-inch OLED Display",
+      "category": "furniture",
+      "shop": "Furniture Store",
+      "price": 780,
+      "color": "#0f172a",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Ultra-slim entertainment screen for your living room."
+    },
+    {
+      "id": "furn_plant",
+      "name": "Indoor Palm Planter",
+      "category": "furniture",
+      "shop": "Furniture Store",
+      "price": 120,
+      "color": "#16a34a",
+      "energy_restore": 0,
+      "health_restore": 0,
+      "description": "Brings fresh greenery indoors."
+    }
+  ]
+}
